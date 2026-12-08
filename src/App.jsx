@@ -180,7 +180,7 @@ function App() {
                 <div className="max-w-md mx-auto bg-white rounded-2xl shadow-xl p-8 text-center">
                     <p className="text-gray-600 mb-6">Stuur je declaraties en bonnen in. Log in met je <strong>@cafetheaterfestival.nl</strong>-account, of als gast met het Google-account waarvoor het festival dit heeft aangezet.</p>
                     {authFout && <p className="text-red-600 text-sm mb-4">{authFout}</p>}
-                    <button onClick={login} className="w-full py-3 px-6 bg-[#20747F] hover:bg-[#1a5f68] text-white font-semibold rounded-lg transition">
+                    <button onClick={login} className="w-full py-3 px-6 bg-[#2A8085] hover:bg-[#1a5f68] text-white font-semibold rounded-lg transition">
                         Inloggen met Google
                     </button>
                 </div>
@@ -207,11 +207,11 @@ function App() {
                         <label className="block text-sm font-medium text-gray-700 mb-1">Wat wil je insturen?</label>
                         <div className="grid grid-cols-2 gap-2">
                             <button type="button" onClick={() => setForm((f) => ({ ...f, soort: 'declaratie' }))}
-                                className={`py-2 rounded-lg border text-sm font-medium ${form.soort === 'declaratie' ? 'bg-[#20747F] text-white border-[#20747F]' : 'border-gray-300 text-gray-600'}`}>
+                                className={`py-2 rounded-lg border text-sm font-medium ${form.soort === 'declaratie' ? 'bg-[#2A8085] text-white border-[#2A8085]' : 'border-gray-300 text-gray-600'}`}>
                                 💶 Declaratie (uitbetalen)
                             </button>
                             <button type="button" onClick={() => setForm((f) => ({ ...f, soort: 'bon' }))}
-                                className={`py-2 rounded-lg border text-sm font-medium ${form.soort === 'bon' ? 'bg-[#20747F] text-white border-[#20747F]' : 'border-gray-300 text-gray-600'}`}>
+                                className={`py-2 rounded-lg border text-sm font-medium ${form.soort === 'bon' ? 'bg-[#2A8085] text-white border-[#2A8085]' : 'border-gray-300 text-gray-600'}`}>
                                 🧾 Bon (met de pas betaald)
                             </button>
                         </div>
@@ -243,7 +243,7 @@ function App() {
                             </div>
                         ))}
                         <div className="flex items-center justify-between">
-                            <button type="button" onClick={voegItemToe} className="text-sm text-[#20747F] font-medium hover:underline">+ Nog een post toevoegen</button>
+                            <button type="button" onClick={voegItemToe} className="text-sm text-[#2A8085] font-medium hover:underline">+ Nog een post toevoegen</button>
                             <span className="text-sm text-gray-600">Totaal: <strong>{euro(totaal)}</strong></span>
                         </div>
                     </div>
@@ -276,7 +276,7 @@ function App() {
                     {foutmelding && <p className="text-red-600 text-sm">{foutmelding}</p>}
 
                     <SubmitButton loading={status === 'submitting'} label="Insturen" loadingLabel="Bezig met insturen…"
-                        className="w-full py-3 bg-[#20747F] hover:bg-[#1a5f68] text-white font-semibold rounded-lg transition disabled:opacity-50" />
+                        className="w-full py-3 bg-[#2A8085] hover:bg-[#1a5f68] text-white font-semibold rounded-lg transition disabled:opacity-50" />
                 </form>
 
                 <h2 className="text-white font-semibold mt-8 mb-3">Jouw declaraties</h2>
