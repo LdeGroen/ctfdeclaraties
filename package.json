@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "ctf-ui": "github:LdeGroen/ctf-ui#v0.8.1",
+    "ctf-ui": "github:LdeGroen/ctf-ui#v0.8.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
