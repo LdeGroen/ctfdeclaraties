@@ -288,7 +288,7 @@ function App() {
                             const [label, cls] = STATUS_LABEL[d.status] || [d.status, 'text-gray-700 bg-gray-100'];
                             const aantalPosten = (d.items || []).length;
                             return (
-                                <div key={d.id} className="bg-white rounded-lg p-3 flex items-center justify-between shadow">
+                                <div key={d.id} className="bg-white rounded-lg p-3 flex items-center justify-between shadow-sm">
                                     <div className="min-w-0">
                                         <div className="font-medium text-gray-800 truncate">{euro(d.bedrag)} · {d.soort === 'bon' ? 'bon' : 'declaratie'}{aantalPosten > 1 ? ` · ${aantalPosten} posten` : ''}</div>
                                         <div className="text-xs text-gray-500 truncate">{fmtDatum(d.datum || d.created_at)} — {d.omschrijving}</div>
